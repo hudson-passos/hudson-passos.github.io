@@ -26,6 +26,7 @@
     body:not(:has(.view:target)) a[href="#about"], body:has(#about:target) a[href="#about"], body:has(#publications:target) a[href="#publications"], body:has(#projects:target) a[href="#projects"], body:has(#talks:target) a[href="#talks"], body:has(#teaching:target) a[href="#teaching"], body:has(#cv:target) a[href="#cv"] { color: var(--link); border-bottom-color: var(--link); }
     .layout { width: 100%; max-width: 1280px; margin: 2.5rem auto 3rem; padding: 0 1rem; flex: 1; display: grid; grid-template-columns: 220px minmax(0, 800px); gap: 3rem; align-items: start; }
     .sidebar { position: sticky; top: 2rem; font-size: .85rem; }
+    .profile-photo { display: block; width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 0 1rem; }
     .sidebar h2 { font-size: 1.1rem; line-height: 1.3; margin: 0 0 .6rem; }
     .sidebar p { margin: 0 0 1.2rem; }
     .profile-links { display: flex; flex-direction: column; gap: .65rem; }
@@ -88,6 +89,7 @@
 
   <div class="layout">
     <aside class="sidebar" aria-label="Profile">
+      <img class="profile-photo" src="/profile1.jpg" alt="Photo of Hudson Passos" width="150" height="150">
       <h2>Hudson Passos</h2>
       <p>PhD Candidate | Regenerative agriculture, landscape &amp; biodiversity</p>
       <p>Wageningen University &amp; Research (WUR)</p>
@@ -119,7 +121,6 @@
       <section class="view" id="publications">
         <h1>Publications</h1>
         <div class="entry"><div class="date">2007</div><h3>Quantificação experimental do efeito da argilosidade sobre propriedades petrofísicas de sedimentos siliciclásticos</h3><p class="detail">José Agnelo Soares, Giovanni C. Stael, Maura Renata de T. Carvalho, Dayvison Carlos C. Carvalho, and <strong>Hudson Passos</strong></p><p class="detail"><em>10th International Congress of the Brazilian Geophysical Society &amp; EXPOGEF 2007, Rio de Janeiro, Brazil, 19-23 November 2007</em></p><p class="detail">DOI: <a href="https://doi.org/10.1190/sbgf2007-431">10.1190/sbgf2007-431</a></p></div>
-        
         <h2>Preprints</h2>
         <div class="entry"><div class="date">2026</div><h3>Mapping of nematode-based indices across Europe reveals land use and climate as key predictors</h3><p class="detail">Doina Thais Constance Mani, <strong>Hudson Passos</strong>, Carmen Vazquez Martin, Rachel Creamer, Raquel Campos Herrera, Andrea Čerevková, Marcel Ciobanu, Sofia R. Costa, Marie Dam, Stefan Geisen, Christian Mulder, Liliane Ruess, Marie Sunneman, Cécile Villenave, and Vera Leatitia Mulder</p><p class="detail">DOI: <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7417382">10.2139/ssrn.7417382</a></p></div>
       </section>

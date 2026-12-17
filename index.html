@@ -23,7 +23,7 @@
     .site-navigation ul { display: flex; flex-wrap: wrap; gap: 1.6rem; margin: 0; padding: 0; list-style: none; }
     .site-navigation li a { display: block; color: var(--ink); text-decoration: none; border-bottom: 2px solid transparent; padding: .15rem 0; }
     .site-navigation li a:hover { border-color: var(--link); color: var(--link); }
-    body:not(:has(.view:target)) a[href="#about"], body:has(#about:target) a[href="#about"], body:has(#publications:target) a[href="#publications"], body:has(#projects:target) a[href="#projects"], body:has(#talks:target) a[href="#talks"], body:has(#teaching:target) a[href="#teaching"], body:has(#cv:target) a[href="#cv"] { color: var(--link); border-bottom-color: var(--link); }
+    body:not(:has(.view:target)) a[href="#about"], body:has(#about:target) a[href="#about"], body:has(#publications:target) a[href="#publications"], body:has(#projects:target) a[href="#projects"], body:has(#teaching:target) a[href="#teaching"], body:has(#cv:target) a[href="#cv"] { color: var(--link); border-bottom-color: var(--link); }
     .layout { width: 100%; max-width: 1280px; margin: 2.5rem auto 3rem; padding: 0 1rem; flex: 1; display: grid; grid-template-columns: 220px minmax(0, 800px); gap: 3rem; align-items: start; }
     .sidebar { position: sticky; top: 2rem; font-size: .85rem; }
     .profile-photo { display: block; width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 0 1rem; }
@@ -44,12 +44,11 @@
     main h3 { font-size: 1.15rem; margin: 0 0 .35rem; }
     p { margin: 0 0 1.1rem; }
     ul { padding-left: 1.25em; }
-    .opportunity { border-left: 3px solid var(--link); padding-left: 1em; margin: 1.5em 0; }
     .entry { margin: 0 0 2rem; }
     .entry p { margin: .35rem 0; }
     .date { color: var(--muted); font-size: .8rem; }
     .detail { font-size: .9rem; }
-    .entry-links { display: flex; gap: 1rem; margin-top: .65rem; font-size: .85rem; }
+    .entry-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: .65rem; font-size: .85rem; }
     .footer { background: var(--footer); color: #7a8288; }
     .footer-inner { max-width: 1280px; padding: 1.5rem 1rem; margin: auto; }
     .footer p { margin: .4rem 0; font-size: .7rem; }
@@ -79,7 +78,6 @@
           <li><a href="#about">About</a></li>
           <li><a href="#publications">Publications</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#talks">Talks</a></li>
           <li><a href="#teaching">Teaching</a></li>
           <li><a href="#cv">CV</a></li>
         </ul>
@@ -106,11 +104,13 @@
         <h1>About me</h1>
         <p>Text. Text. Text. <a href="https://example.invalid/link">Text</a>.</p>
         <h2>Research</h2>
-        <p>Text. Text. Text.</p>
-        <ul><li>Text</li><li>Text</li><li>Text</li><li>Text</li><li>Text</li></ul>
-        <p class="opportunity"><strong>Subtitle.</strong> Text. Text.</p>
-        <h2>Recent talk</h2>
-        <p>Text — <a href="#talks">Title</a>, text. <a href="https://example.invalid/slides.pdf">Slides (PDF)</a>.</p>
+        <div class="entry">
+          <h3>Regenerative agriculture, landscape complexity and biodiversity</h3>
+          <div class="date">September 2025 – present (expected end: 2029)</div>
+          <p>This PhD project investigates how regenerative farming practices and landscape complexity together influence biodiversity in Dutch agricultural landscapes. It aims to identify the soil and landscape conditions under which these practices can best support biodiversity and ecosystem services.</p>
+          <p>The project is part of <a href="https://regenl.nl/">ReGeNL</a>, a Dutch programme working with farmers to develop regenerative agriculture that supports healthy soils, nature restoration and viable farm businesses.</p>
+          <div class="entry-links"><a href="https://regenl.nl/hudson-passos/">My ReGeNL profile</a><a href="https://research.wur.nl/en/projects/modelling-the-effects-of-regenerative-farming-on-ecosystem-servic/">WUR project page</a></div>
+        </div>
         <h2>Education</h2>
         <div class="entry"><h3>PhD candidate</h3><div class="date">September 2025 – present</div><p class="detail">Wageningen University &amp; Research · <a href="#projects">Research project</a></p></div>
         <div class="entry"><h3>MSc in Earth and Environment</h3><div class="date">September 2023 – August 2025</div><p class="detail">Wageningen University &amp; Research · Soil Geography and Earth Surface Dynamics</p></div>
@@ -132,14 +132,8 @@
           <div class="date">September 2025 – present (expected end: 2029)</div>
           <p>This PhD project investigates how regenerative farming practices and landscape complexity together influence biodiversity in Dutch agricultural landscapes. It aims to identify the soil and landscape conditions under which these practices can best support biodiversity and ecosystem services.</p>
           <p>The project is part of <a href="https://regenl.nl/">ReGeNL</a>, a Dutch programme working with farmers to develop regenerative agriculture that supports healthy soils, nature restoration and viable farm businesses.</p>
-          <div class="entry-links"><a href="https://regenl.nl/hudson-passos/">My ReGeNL profile</a></div>
+          <div class="entry-links"><a href="https://regenl.nl/hudson-passos/">My ReGeNL profile</a><a href="https://research.wur.nl/en/projects/modelling-the-effects-of-regenerative-farming-on-ecosystem-servic/">WUR project page</a></div>
         </div>
-      </section>
-
-      <section class="view" id="talks">
-        <h1>Talks</h1>
-        <h2>Text</h2>
-        <div class="entry"><h3>Title</h3><div class="date">Text</div><p>Subtitle</p><p>Text.</p><div class="entry-links"><a href="https://example.invalid/slides.pdf">Slides (PDF)</a></div></div>
       </section>
 
       <section class="view" id="teaching">

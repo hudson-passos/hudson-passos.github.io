@@ -49,6 +49,8 @@
     .date { color: var(--muted); font-size: .8rem; }
     .detail { font-size: .9rem; }
     .entry-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: .65rem; font-size: .85rem; }
+    .about-section-content { border-left: 3px solid var(--link); padding: .1rem 0 .1rem 1.1rem; }
+    .about-section-content .entry:last-child { margin-bottom: 0; }
     .footer { background: var(--footer); color: #7a8288; }
     .footer-inner { max-width: 1280px; padding: 1.5rem 1rem; margin: auto; }
     .footer p { margin: .4rem 0; font-size: .7rem; }
@@ -104,17 +106,21 @@
         <h1>About me</h1>
         <p>Text. Text. Text. <a href="https://example.invalid/link">Text</a>.</p>
         <h2>Research</h2>
-        <div class="entry">
-          <h3>Regenerative agriculture, landscape complexity and biodiversity</h3>
-          <div class="date">September 2025 – present (expected end: 2029)</div>
-          <p>This PhD project investigates how regenerative farming practices and landscape complexity together influence biodiversity in Dutch agricultural landscapes. It aims to identify the soil and landscape conditions under which these practices can best support biodiversity and ecosystem services.</p>
-          <p>The project is part of <a href="https://regenl.nl/">ReGeNL</a>, a Dutch programme working with farmers to develop regenerative agriculture that supports healthy soils, nature restoration and viable farm businesses.</p>
-          <div class="entry-links"><a href="https://regenl.nl/hudson-passos/">My ReGeNL profile</a><a href="https://research.wur.nl/en/projects/modelling-the-effects-of-regenerative-farming-on-ecosystem-servic/">WUR project page</a></div>
+        <div class="about-section-content">
+          <div class="entry">
+            <h3>Modelling the effects of regenerative farming on ecosystem services and biodiversity</h3>
+            <div class="date">September 2025 – present (expected end: 2029)</div>
+            <p>This PhD project investigates how regenerative farming practices and landscape complexity together influence biodiversity in Dutch agricultural landscapes. It aims to identify the soil and landscape conditions under which these practices can best support biodiversity and ecosystem services.</p>
+            <p>The project is part of <a href="https://regenl.nl/">ReGeNL</a>, a Dutch programme working with farmers to develop regenerative agriculture that supports healthy soils, nature restoration and viable farm businesses.</p>
+            <div class="entry-links"><a href="https://regenl.nl/hudson-passos/">My ReGeNL profile</a><a href="https://research.wur.nl/en/projects/modelling-the-effects-of-regenerative-farming-on-ecosystem-servic/">WUR project page</a></div>
+          </div>
         </div>
         <h2>Education</h2>
-        <div class="entry"><h3>PhD candidate</h3><div class="date">September 2025 – present</div><p class="detail">Wageningen University &amp; Research · <a href="#projects">Research project</a></p></div>
-        <div class="entry"><h3>MSc in Earth and Environment</h3><div class="date">September 2023 – August 2025</div><p class="detail">Wageningen University &amp; Research · Soil Geography and Earth Surface Dynamics</p></div>
-        <div class="entry"><h3>BSc in Geology</h3><p class="detail">Federal University of Rio de Janeiro, Brazil</p></div>
+        <div class="about-section-content">
+          <div class="entry"><h3>PhD candidate</h3><div class="date">September 2025 – present</div><p class="detail">Wageningen University &amp; Research · <a href="#projects">Research project</a></p></div>
+          <div class="entry"><h3>MSc in Earth and Environment</h3><div class="date">September 2023 – August 2025</div><p class="detail">Wageningen University &amp; Research · Soil Geography and Earth Surface Dynamics</p></div>
+          <div class="entry"><h3>BSc in Geology</h3><p class="detail">Federal University of Rio de Janeiro, Brazil</p></div>
+        </div>
         <p>Text <a href="#publications">publications</a>, <a href="#projects">research projects</a>, <a href="#teaching">teaching and mentoring</a>.</p>
       </section>
 
@@ -128,7 +134,7 @@
       <section class="view" id="projects">
         <h1>Research projects</h1>
         <div class="entry">
-          <h3>Regenerative agriculture, landscape complexity and biodiversity</h3>
+          <h3>Modelling the effects of regenerative farming on ecosystem services and biodiversity</h3>
           <div class="date">September 2025 – present (expected end: 2029)</div>
           <p>This PhD project investigates how regenerative farming practices and landscape complexity together influence biodiversity in Dutch agricultural landscapes. It aims to identify the soil and landscape conditions under which these practices can best support biodiversity and ecosystem services.</p>
           <p>The project is part of <a href="https://regenl.nl/">ReGeNL</a>, a Dutch programme working with farmers to develop regenerative agriculture that supports healthy soils, nature restoration and viable farm businesses.</p>
@@ -148,10 +154,6 @@
         <h1>Curriculum vitae</h1>
         <p><a href="https://github.com/hudson-passos/hudson-passos.github.io/blob/main/cv.pdf">Download my CV (PDF)</a></p>
         <p>Text. Text. Text.</p>
-        <h2>Education</h2>
-        <div class="entry"><h3>PhD candidate</h3><div class="date">September 2025 – present (expected end: 2029)</div><p class="detail">Wageningen University &amp; Research</p><p class="detail">Research on regenerative farming, landscape complexity and biodiversity. <a href="#projects">Project details</a>.</p></div>
-        <div class="entry"><h3>MSc in Earth and Environment</h3><div class="date">September 2023 – August 2025</div><p class="detail">Wageningen University &amp; Research</p><p class="detail">Specialisation: Soil Geography and Earth Surface Dynamics.</p><p class="detail">Thesis: <em>Spatial Patterns of Nematode's Functional Diversity Across Europe</em>.</p></div>
-        <div class="entry"><h3>BSc in Geology</h3><p class="detail">Federal University of Rio de Janeiro, Brazil</p></div>
       </section>
     </main>
   </div>

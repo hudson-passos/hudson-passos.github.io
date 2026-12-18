@@ -23,7 +23,14 @@
     .site-navigation ul { display: flex; flex-wrap: wrap; gap: 1.6rem; margin: 0; padding: 0; list-style: none; }
     .site-navigation li a { display: block; color: var(--ink); text-decoration: none; border-bottom: 2px solid transparent; padding: .15rem 0; }
     .site-navigation li a:hover { border-color: var(--link); color: var(--link); }
-    body:not(:has(.view:target)) a[href="#about"], body:has(#about:target) a[href="#about"], body:has(#publications:target) a[href="#publications"], body:has(#projects:target) a[href="#projects"], body:has(#experience:target) a[href="#experience"], body:has(#teaching:target) a[href="#teaching"], body:has(#cv:target) a[href="#cv"] { color: var(--link); border-bottom-color: var(--link); }
+    body:not(:has(.view:target)) a[href="#about"],
+    body:has(#about:target) a[href="#about"],
+    body:has(#publications:target) a[href="#publications"],
+    body:has(#projects:target) a[href="#projects"],
+    body:has(#experience:target) a[href="#experience"],
+    body:has(#training:target) a[href="#training"],
+    body:has(#teaching:target) a[href="#teaching"],
+    body:has(#cv:target) a[href="#cv"] { color: var(--link); border-bottom-color: var(--link); }
     .layout { width: 100%; max-width: 1280px; margin: 2.5rem auto 3rem; padding: 0 1rem; flex: 1; display: grid; grid-template-columns: 260px minmax(0, 800px); gap: 3rem; align-items: start; }
     .sidebar { position: sticky; top: 2rem; font-size: .85rem; }
     .profile-photo { display: block; width: 250px; height: 250px; object-fit: cover; object-position: center 30%; border-radius: 50%; margin: 0 0 1rem; }
@@ -84,6 +91,7 @@
           <li><a href="#publications">Publications</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#experience">Industry experience</a></li>
+          <li><a href="#training">Additional training</a></li>
           <li><a href="#teaching">Teaching</a></li>
           <li><a href="#cv">CV</a></li>
         </ul>
@@ -157,17 +165,15 @@
       </section>
       <section class="view" id="experience">
         <h1>Industry experience</h1>
-        <p>Before moving into environmental research, I worked as an exploration geologist at Petrobras. My industry experience spans geological reporting, data analysis and international collaboration, including a secondment in the Netherlands.</p>
-
+        <p>Before moving into environmental research, I worked as an exploration geologist at Petrobras. My industry experience spans geological interpretation, prospect assessment and international collaboration, including a secondment in the Netherlands.</p>
         <h2>Exploration geology at Petrobras</h2>
         <div class="entry">
           <h3>Exploration geologist</h3>
           <div class="date">March 2010 – April 2022</div>
           <p class="detail">Petrobras · Rio de Janeiro, Brazil</p>
-          <p>I prepared technical reports and presented geological information at technical committee meetings and in farm-out proposals to international partner companies.</p>
-          <p>I also used Excel, Python and R for data cleaning, visualisation and regression analysis, producing reports and graphics to communicate findings to management.</p>
+          <p>I interpreted and evaluated subsurface geological data to map structures and reservoir geometries, using Petrel, OpenWorks and PaleoScan. My work included assessing deep-water exploration opportunities along Brazil’s eastern margin and in Benin, Angola and Tanzania, including prospect volume and risk assessments.</p>
+          <p>I also integrated geological and industry data in GIS to develop regional and fairway maps, and assessed geological risks in emerging exploration plays.</p>
         </div>
-
         <h2>International secondment</h2>
         <div class="entry">
           <h3>Secondee geologist</h3>
@@ -175,12 +181,28 @@
           <p class="detail">POG B.V. · Rotterdam, the Netherlands</p>
           <p>As a secondee to a Petrobras subsidiary, I collaborated with an international team to prepare technical reports supporting decisions on asset entry or relinquishment in Tanzania, Namibia and Benin.</p>
         </div>
-
         <h2>From geology to environmental research</h2>
         <p>My work in industry is part of a broader Earth sciences background that includes a BSc in Geology and an MSc in Earth and Environment. I now apply my analytical skills to research on regenerative farming, biodiversity and ecosystem services.</p>
         <div class="entry-links">
           <a href="#projects">Current research project</a>
           <a href="/cv.pdf" target="_blank" rel="noopener noreferrer">Curriculum vitae (PDF, opens in new tab)</a>
+        </div>
+      </section>
+      <section class="view" id="training">
+        <h1>Additional training</h1>
+        <div class="entry">
+          <!-- Replace the href below with the URL of your PDF certificate. -->
+          <h3><a href="/certificates/methodology-statistics-data-science.pdf" target="_blank" rel="noopener noreferrer">Methodology and Statistics in Data Science</a></h3>
+          <div class="date">July 2022</div>
+          <p class="detail">Specialization · 112 hours</p>
+          <p>Utrecht University · Utrecht, the Netherlands</p>
+        </div>
+        <div class="entry">
+          <!-- Replace the href below with the URL of your PDF certificate. -->
+          <h3><a href="/certificates/deep-learning-algorithms-applications.pdf" target="_blank" rel="noopener noreferrer">Deep Learning – Algorithms and Applications</a></h3>
+          <div class="date">January 2021 – April 2021</div>
+          <p class="detail">Extension Program · 400 hours</p>
+          <p>Federal University of Minas Gerais · Belo Horizonte, Brazil</p>
         </div>
       </section>
       <section class="view" id="teaching">
